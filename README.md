@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Alexandr 👋
 
-<!--
-**AleksRoyal/AleksRoyal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+WordPress developer. I build themes and plugins for documentation sites, SEO and AI tools, and integrations with Russian LLMs (GigaChat, Cloud.ru).
 
-Here are some ideas to get you started:
+**Plugins**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does | Where |
+|---|---|---|
+| [TermPilot](https://wordpress.org/plugins/termpilot/) | Drag-and-drop manual order for categories and terms | WordPress.org |
+| [dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) | GigaChat models for DeepSeek Harness: Cloud.ru and Sber GigaChat API | npm · GitHub |
+| MetaPilot AI | AI-generated SEO titles, descriptions and alt texts | coming to WordPress.org |
+| PinPilot | Pin posts to the top of category archives | coming to WordPress.org |
+
+**Stack:** PHP · WordPress · JavaScript · TypeScript · Node.js · LLM APIs
+
+**Contact:** [WordPress.org profile](https://profiles.wordpress.org/alexandrpolyakov/) · alex.s3m@gmail.com / Telegram: @alex_polyakov_info
